@@ -1,0 +1,31 @@
+# R specific
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rapp.history
+.Rhistory
+.RData
+*-current
+.RDataTmp
+
+# Large Geospatial Data & External Assets
+*.osm.pbf
+*.zip
+*.tif
+*.gpkg
+*.xlsx
+*.csv
+*.rds
+*.mapdb*
+checkpoints/
+network_*/
+r5r-log.log
+
+# R packages
+renv/
+library/
+
+# OS specific
+.DS_Store
+Thumbs.db
